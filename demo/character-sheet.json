@@ -1,0 +1,1558 @@
+{
+  "image": "character-sheet.png",
+  "imageSize": {
+    "w": 512,
+    "h": 179
+  },
+  "pixelArt": true,
+  "facingNote": "原图默认面向右；我方站右侧，所以 hero 侧绘制时水平翻转（面向左），enemy 不翻转。锚点=脚底中心，y 向下为正。",
+  "skins": {
+    "r1": {
+      "label": "男·武将",
+      "camp": "hero",
+      "rig": 1,
+      "gender": "M",
+      "poses": {
+        "idle": [
+          "r1_legs_idle",
+          "r1_body_idle",
+          "r1_head"
+        ],
+        "attack": [
+          "r1_legs_atk",
+          "r1_body_atk",
+          "r1_head_atk"
+        ]
+      },
+      "altHeads": {
+        "h50": {
+          "idle": [
+            "r1_legs_idle",
+            "r1_body_idle",
+            "r1_head_h50"
+          ],
+          "attack": [
+            "r1_legs_atk",
+            "r1_body_atk",
+            "r1_head_h50_atk"
+          ]
+        },
+        "z": {
+          "idle": [
+            "r1_legs_idle",
+            "r1_body_idle",
+            "r1_head_z"
+          ],
+          "attack": [
+            "r1_legs_atk",
+            "r1_body_atk",
+            "r1_head_z_atk"
+          ]
+        }
+      }
+    },
+    "r1n": {
+      "label": "女·武将",
+      "camp": "hero",
+      "rig": 1,
+      "gender": "F",
+      "poses": {
+        "idle": [
+          "r1n_legs_idle",
+          "r1n_body_idle",
+          "r1n_head"
+        ],
+        "attack": [
+          "r1n_legs_atk",
+          "r1n_body_atk",
+          "r1n_head_atk"
+        ]
+      },
+      "altHeads": {
+        "h50": {
+          "idle": [
+            "r1n_legs_idle",
+            "r1n_body_idle",
+            "r1n_head_h50"
+          ],
+          "attack": [
+            "r1n_legs_atk",
+            "r1n_body_atk",
+            "r1n_head_h50_atk"
+          ]
+        },
+        "z": {
+          "idle": [
+            "r1n_legs_idle",
+            "r1n_body_idle",
+            "r1n_head_z"
+          ],
+          "attack": [
+            "r1n_legs_atk",
+            "r1n_body_atk",
+            "r1n_head_z_atk"
+          ]
+        }
+      }
+    },
+    "r2": {
+      "label": "男·文人",
+      "camp": "hero",
+      "rig": 2,
+      "gender": "M",
+      "poses": {
+        "idle": [
+          "r2_legs_idle",
+          "r2_body_idle",
+          "r2_head"
+        ],
+        "attack": [
+          "r2_legs_atk",
+          "r2_body_atk",
+          "r2_head_atk"
+        ]
+      },
+      "altHeads": {
+        "h50": {
+          "idle": [
+            "r2_legs_idle",
+            "r2_body_idle",
+            "r2_head_h50"
+          ],
+          "attack": [
+            "r2_legs_atk",
+            "r2_body_atk",
+            "r2_head_h50_atk"
+          ]
+        },
+        "z": {
+          "idle": [
+            "r2_legs_idle",
+            "r2_body_idle",
+            "r2_head_z"
+          ],
+          "attack": [
+            "r2_legs_atk",
+            "r2_body_atk",
+            "r2_head_z_atk"
+          ]
+        }
+      }
+    },
+    "r2n": {
+      "label": "女·文人",
+      "camp": "hero",
+      "rig": 2,
+      "gender": "F",
+      "poses": {
+        "idle": [
+          "r2n_legs_idle",
+          "r2n_body_idle",
+          "r2n_head"
+        ],
+        "attack": [
+          "r2n_legs_atk",
+          "r2n_body_atk",
+          "r2n_head_atk"
+        ]
+      },
+      "altHeads": {
+        "h50": {
+          "idle": [
+            "r2n_legs_idle",
+            "r2n_body_idle",
+            "r2n_head_h50"
+          ],
+          "attack": [
+            "r2n_legs_atk",
+            "r2n_body_atk",
+            "r2n_head_h50_atk"
+          ]
+        },
+        "z": {
+          "idle": [
+            "r2n_legs_idle",
+            "r2n_body_idle",
+            "r2n_head_z"
+          ],
+          "attack": [
+            "r2n_legs_atk",
+            "r2n_body_atk",
+            "r2n_head_z_atk"
+          ]
+        }
+      }
+    },
+    "r3": {
+      "label": "男·异人",
+      "camp": "hero",
+      "rig": 3,
+      "gender": "M",
+      "poses": {
+        "idle": [
+          "r3_legs_idle",
+          "r3_body_idle",
+          "r3_head"
+        ],
+        "attack": [
+          "r3_legs_atk",
+          "r3_body_atk",
+          "r3_head_atk"
+        ]
+      },
+      "altHeads": {
+        "h50": {
+          "idle": [
+            "r3_legs_idle",
+            "r3_body_idle",
+            "r3_head_h50"
+          ],
+          "attack": [
+            "r3_legs_atk",
+            "r3_body_atk",
+            "r3_head_h50_atk"
+          ]
+        },
+        "z": {
+          "idle": [
+            "r3_legs_idle",
+            "r3_body_idle",
+            "r3_head_z"
+          ],
+          "attack": [
+            "r3_legs_atk",
+            "r3_body_atk",
+            "r3_head_z_atk"
+          ]
+        }
+      }
+    },
+    "r3n": {
+      "label": "女·异人",
+      "camp": "hero",
+      "rig": 3,
+      "gender": "F",
+      "poses": {
+        "idle": [
+          "r3n_legs_idle",
+          "r3n_body_idle",
+          "r3n_head"
+        ],
+        "attack": [
+          "r3n_legs_atk",
+          "r3n_body_atk",
+          "r3n_head_atk"
+        ]
+      },
+      "altHeads": {
+        "h50": {
+          "idle": [
+            "r3n_legs_idle",
+            "r3n_body_idle",
+            "r3n_head_h50"
+          ],
+          "attack": [
+            "r3n_legs_atk",
+            "r3n_body_atk",
+            "r3n_head_h50_atk"
+          ]
+        },
+        "z": {
+          "idle": [
+            "r3n_legs_idle",
+            "r3n_body_idle",
+            "r3n_head_z"
+          ],
+          "attack": [
+            "r3n_legs_atk",
+            "r3n_body_atk",
+            "r3n_head_z_atk"
+          ]
+        }
+      }
+    },
+    "n1": {
+      "label": "男·贼兵",
+      "camp": "enemy",
+      "rig": 1,
+      "gender": "M",
+      "poses": {
+        "idle": [
+          "n1_legs_idle",
+          "n1_body_idle",
+          "n1_head"
+        ],
+        "attack": [
+          "n1_legs_atk",
+          "n1_body_atk",
+          "n1_head_atk"
+        ]
+      }
+    },
+    "n1n": {
+      "label": "女·贼兵",
+      "camp": "enemy",
+      "rig": 1,
+      "gender": "F",
+      "poses": {
+        "idle": [
+          "n1n_legs_idle",
+          "n1n_body_idle",
+          "n1n_head"
+        ],
+        "attack": [
+          "n1n_legs_atk",
+          "n1n_body_atk",
+          "n1n_head_atk"
+        ]
+      }
+    },
+    "n2": {
+      "label": "男·谋士",
+      "camp": "enemy",
+      "rig": 2,
+      "gender": "M",
+      "poses": {
+        "idle": [
+          "n2_legs_idle",
+          "n2_body_idle",
+          "n2_head"
+        ],
+        "attack": [
+          "n2_legs_atk",
+          "n2_body_atk",
+          "n2_head_atk"
+        ]
+      }
+    },
+    "n2n": {
+      "label": "女·谋士",
+      "camp": "enemy",
+      "rig": 2,
+      "gender": "F",
+      "poses": {
+        "idle": [
+          "n2n_legs_idle",
+          "n2n_body_idle",
+          "n2n_head"
+        ],
+        "attack": [
+          "n2n_legs_atk",
+          "n2n_body_atk",
+          "n2n_head_atk"
+        ]
+      }
+    },
+    "n3": {
+      "label": "男·术士",
+      "camp": "enemy",
+      "rig": 3,
+      "gender": "M",
+      "poses": {
+        "idle": [
+          "n3_legs_idle",
+          "n3_body_idle",
+          "n3_head"
+        ],
+        "attack": [
+          "n3_legs_atk",
+          "n3_body_atk",
+          "n3_head_atk"
+        ]
+      }
+    },
+    "n3n": {
+      "label": "女·术士",
+      "camp": "enemy",
+      "rig": 3,
+      "gender": "F",
+      "poses": {
+        "idle": [
+          "n3n_legs_idle",
+          "n3n_body_idle",
+          "n3n_head"
+        ],
+        "attack": [
+          "n3n_legs_atk",
+          "n3n_body_atk",
+          "n3n_head_atk"
+        ]
+      }
+    }
+  },
+  "sprites": {
+    "r1_head": {
+      "x": 321,
+      "y": 75,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -36
+    },
+    "r1_head_atk": {
+      "x": 321,
+      "y": 75,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -35
+    },
+    "r1_body_idle": {
+      "x": 134,
+      "y": 151,
+      "w": 22,
+      "h": 15,
+      "dx": -13,
+      "dy": -19
+    },
+    "r1_body_atk": {
+      "x": 175,
+      "y": 133,
+      "w": 38,
+      "h": 15,
+      "dx": -9,
+      "dy": -19
+    },
+    "r1_legs_idle": {
+      "x": 429,
+      "y": 151,
+      "w": 18,
+      "h": 10,
+      "dx": -9,
+      "dy": -10
+    },
+    "r1_legs_atk": {
+      "x": 345,
+      "y": 151,
+      "w": 19,
+      "h": 10,
+      "dx": -9.5,
+      "dy": -10
+    },
+    "r1_head_h50": {
+      "x": 344,
+      "y": 75,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -36
+    },
+    "r1_head_h50_atk": {
+      "x": 344,
+      "y": 75,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -35
+    },
+    "r1_head_z": {
+      "x": 367,
+      "y": 75,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -36
+    },
+    "r1_head_z_atk": {
+      "x": 367,
+      "y": 75,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -35
+    },
+    "r1n_head": {
+      "x": 390,
+      "y": 75,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -36
+    },
+    "r1n_head_atk": {
+      "x": 390,
+      "y": 75,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -35
+    },
+    "r1n_body_idle": {
+      "x": 158,
+      "y": 151,
+      "w": 22,
+      "h": 15,
+      "dx": -13,
+      "dy": -19
+    },
+    "r1n_body_atk": {
+      "x": 215,
+      "y": 133,
+      "w": 38,
+      "h": 15,
+      "dx": -9,
+      "dy": -19
+    },
+    "r1n_legs_idle": {
+      "x": 449,
+      "y": 151,
+      "w": 18,
+      "h": 10,
+      "dx": -9,
+      "dy": -10
+    },
+    "r1n_legs_atk": {
+      "x": 366,
+      "y": 151,
+      "w": 19,
+      "h": 10,
+      "dx": -9.5,
+      "dy": -10
+    },
+    "r1n_head_h50": {
+      "x": 413,
+      "y": 75,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -36
+    },
+    "r1n_head_h50_atk": {
+      "x": 413,
+      "y": 75,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -35
+    },
+    "r1n_head_z": {
+      "x": 436,
+      "y": 75,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -36
+    },
+    "r1n_head_z_atk": {
+      "x": 436,
+      "y": 75,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -35
+    },
+    "r2_head": {
+      "x": 459,
+      "y": 75,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -34
+    },
+    "r2_head_atk": {
+      "x": 459,
+      "y": 75,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -33
+    },
+    "r2_body_idle": {
+      "x": 75,
+      "y": 133,
+      "w": 23,
+      "h": 16,
+      "dx": -10,
+      "dy": -17
+    },
+    "r2_body_atk": {
+      "x": 370,
+      "y": 110,
+      "w": 38,
+      "h": 16,
+      "dx": -10,
+      "dy": -17
+    },
+    "r2_legs_idle": {
+      "x": 2,
+      "y": 168,
+      "w": 14,
+      "h": 9,
+      "dx": -7,
+      "dy": -9
+    },
+    "r2_legs_atk": {
+      "x": 18,
+      "y": 168,
+      "w": 14,
+      "h": 9,
+      "dx": -7,
+      "dy": -9
+    },
+    "r2_head_h50": {
+      "x": 482,
+      "y": 75,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -34
+    },
+    "r2_head_h50_atk": {
+      "x": 482,
+      "y": 75,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -33
+    },
+    "r2_head_z": {
+      "x": 2,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -34
+    },
+    "r2_head_z_atk": {
+      "x": 2,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -33
+    },
+    "r2n_head": {
+      "x": 25,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -34
+    },
+    "r2n_head_atk": {
+      "x": 25,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -33
+    },
+    "r2n_body_idle": {
+      "x": 100,
+      "y": 133,
+      "w": 23,
+      "h": 16,
+      "dx": -10,
+      "dy": -17
+    },
+    "r2n_body_atk": {
+      "x": 410,
+      "y": 110,
+      "w": 38,
+      "h": 16,
+      "dx": -10,
+      "dy": -17
+    },
+    "r2n_legs_idle": {
+      "x": 34,
+      "y": 168,
+      "w": 14,
+      "h": 9,
+      "dx": -7,
+      "dy": -9
+    },
+    "r2n_legs_atk": {
+      "x": 50,
+      "y": 168,
+      "w": 14,
+      "h": 9,
+      "dx": -7,
+      "dy": -9
+    },
+    "r2n_head_h50": {
+      "x": 48,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -34
+    },
+    "r2n_head_h50_atk": {
+      "x": 48,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -33
+    },
+    "r2n_head_z": {
+      "x": 71,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -34
+    },
+    "r2n_head_z_atk": {
+      "x": 71,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -33
+    },
+    "r3_head": {
+      "x": 94,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -34
+    },
+    "r3_head_atk": {
+      "x": 94,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -31
+    },
+    "r3_body_idle": {
+      "x": 2,
+      "y": 151,
+      "w": 31,
+      "h": 15,
+      "dx": -11,
+      "dy": -18
+    },
+    "r3_body_atk": {
+      "x": 335,
+      "y": 133,
+      "w": 36,
+      "h": 15,
+      "dx": -11,
+      "dy": -18
+    },
+    "r3_legs_idle": {
+      "x": 144,
+      "y": 168,
+      "w": 14,
+      "h": 8,
+      "dx": -7,
+      "dy": -8
+    },
+    "r3_legs_atk": {
+      "x": 160,
+      "y": 168,
+      "w": 14,
+      "h": 8,
+      "dx": -7,
+      "dy": -8
+    },
+    "r3_head_h50": {
+      "x": 117,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -34
+    },
+    "r3_head_h50_atk": {
+      "x": 117,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -31
+    },
+    "r3_head_z": {
+      "x": 140,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -34
+    },
+    "r3_head_z_atk": {
+      "x": 140,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -31
+    },
+    "r3n_head": {
+      "x": 163,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -34
+    },
+    "r3n_head_atk": {
+      "x": 163,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -31
+    },
+    "r3n_body_idle": {
+      "x": 35,
+      "y": 151,
+      "w": 31,
+      "h": 15,
+      "dx": -11,
+      "dy": -18
+    },
+    "r3n_body_atk": {
+      "x": 373,
+      "y": 133,
+      "w": 36,
+      "h": 15,
+      "dx": -11,
+      "dy": -18
+    },
+    "r3n_legs_idle": {
+      "x": 176,
+      "y": 168,
+      "w": 14,
+      "h": 8,
+      "dx": -7,
+      "dy": -8
+    },
+    "r3n_legs_atk": {
+      "x": 192,
+      "y": 168,
+      "w": 14,
+      "h": 8,
+      "dx": -7,
+      "dy": -8
+    },
+    "r3n_head_h50": {
+      "x": 186,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -34
+    },
+    "r3n_head_h50_atk": {
+      "x": 186,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -31
+    },
+    "r3n_head_z": {
+      "x": 209,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -34
+    },
+    "r3n_head_z_atk": {
+      "x": 209,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -31
+    },
+    "n1_head": {
+      "x": 232,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -36
+    },
+    "n1_head_atk": {
+      "x": 232,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -35
+    },
+    "n1_body_idle": {
+      "x": 182,
+      "y": 151,
+      "w": 22,
+      "h": 15,
+      "dx": -13,
+      "dy": -19
+    },
+    "n1_body_atk": {
+      "x": 255,
+      "y": 133,
+      "w": 38,
+      "h": 15,
+      "dx": -9,
+      "dy": -19
+    },
+    "n1_legs_idle": {
+      "x": 469,
+      "y": 151,
+      "w": 18,
+      "h": 10,
+      "dx": -9,
+      "dy": -10
+    },
+    "n1_legs_atk": {
+      "x": 387,
+      "y": 151,
+      "w": 19,
+      "h": 10,
+      "dx": -9.5,
+      "dy": -10
+    },
+    "n1n_head": {
+      "x": 255,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -36
+    },
+    "n1n_head_atk": {
+      "x": 255,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -35
+    },
+    "n1n_body_idle": {
+      "x": 206,
+      "y": 151,
+      "w": 22,
+      "h": 15,
+      "dx": -13,
+      "dy": -19
+    },
+    "n1n_body_atk": {
+      "x": 295,
+      "y": 133,
+      "w": 38,
+      "h": 15,
+      "dx": -9,
+      "dy": -19
+    },
+    "n1n_legs_idle": {
+      "x": 489,
+      "y": 151,
+      "w": 18,
+      "h": 10,
+      "dx": -9,
+      "dy": -10
+    },
+    "n1n_legs_atk": {
+      "x": 408,
+      "y": 151,
+      "w": 19,
+      "h": 10,
+      "dx": -9.5,
+      "dy": -10
+    },
+    "n2_head": {
+      "x": 278,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -34
+    },
+    "n2_head_atk": {
+      "x": 278,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -33
+    },
+    "n2_body_idle": {
+      "x": 125,
+      "y": 133,
+      "w": 23,
+      "h": 16,
+      "dx": -10,
+      "dy": -17
+    },
+    "n2_body_atk": {
+      "x": 450,
+      "y": 110,
+      "w": 38,
+      "h": 16,
+      "dx": -10,
+      "dy": -17
+    },
+    "n2_legs_idle": {
+      "x": 66,
+      "y": 168,
+      "w": 14,
+      "h": 9,
+      "dx": -7,
+      "dy": -9
+    },
+    "n2_legs_atk": {
+      "x": 82,
+      "y": 168,
+      "w": 14,
+      "h": 9,
+      "dx": -7,
+      "dy": -9
+    },
+    "n2n_head": {
+      "x": 301,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -34
+    },
+    "n2n_head_atk": {
+      "x": 301,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -33
+    },
+    "n2n_body_idle": {
+      "x": 150,
+      "y": 133,
+      "w": 23,
+      "h": 16,
+      "dx": -10,
+      "dy": -17
+    },
+    "n2n_body_atk": {
+      "x": 2,
+      "y": 133,
+      "w": 38,
+      "h": 16,
+      "dx": -10,
+      "dy": -17
+    },
+    "n2n_legs_idle": {
+      "x": 98,
+      "y": 168,
+      "w": 14,
+      "h": 9,
+      "dx": -7,
+      "dy": -9
+    },
+    "n2n_legs_atk": {
+      "x": 114,
+      "y": 168,
+      "w": 14,
+      "h": 9,
+      "dx": -7,
+      "dy": -9
+    },
+    "n3_head": {
+      "x": 324,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -34
+    },
+    "n3_head_atk": {
+      "x": 324,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -31
+    },
+    "n3_body_idle": {
+      "x": 68,
+      "y": 151,
+      "w": 31,
+      "h": 15,
+      "dx": -11,
+      "dy": -18
+    },
+    "n3_body_atk": {
+      "x": 411,
+      "y": 133,
+      "w": 36,
+      "h": 15,
+      "dx": -11,
+      "dy": -18
+    },
+    "n3_legs_idle": {
+      "x": 208,
+      "y": 168,
+      "w": 14,
+      "h": 8,
+      "dx": -7,
+      "dy": -8
+    },
+    "n3_legs_atk": {
+      "x": 224,
+      "y": 168,
+      "w": 14,
+      "h": 8,
+      "dx": -7,
+      "dy": -8
+    },
+    "n3n_head": {
+      "x": 347,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -34
+    },
+    "n3n_head_atk": {
+      "x": 347,
+      "y": 110,
+      "w": 21,
+      "h": 21,
+      "dx": -10.5,
+      "dy": -31
+    },
+    "n3n_body_idle": {
+      "x": 101,
+      "y": 151,
+      "w": 31,
+      "h": 15,
+      "dx": -11,
+      "dy": -18
+    },
+    "n3n_body_atk": {
+      "x": 449,
+      "y": 133,
+      "w": 36,
+      "h": 15,
+      "dx": -11,
+      "dy": -18
+    },
+    "n3n_legs_idle": {
+      "x": 240,
+      "y": 168,
+      "w": 14,
+      "h": 8,
+      "dx": -7,
+      "dy": -8
+    },
+    "n3n_legs_atk": {
+      "x": 256,
+      "y": 168,
+      "w": 14,
+      "h": 8,
+      "dx": -7,
+      "dy": -8
+    }
+  },
+  "effects": {
+    "thunder": {
+      "label": "雷电",
+      "sequence": [
+        "thunder_0",
+        "thunder_1",
+        "thunder_2"
+      ],
+      "frameMs": 150,
+      "loop": true,
+      "scale": 1.55,
+      "anchor": "top",
+      "pulse": false
+    },
+    "fire": {
+      "label": "火焰",
+      "sequence": [
+        "fire_0",
+        "fire_1",
+        "fire_2"
+      ],
+      "frameMs": 120,
+      "loop": true,
+      "scale": 1.6,
+      "anchor": "foot",
+      "pulse": false
+    },
+    "star": {
+      "label": "星芒",
+      "sequence": [
+        "star_0"
+      ],
+      "frameMs": 360,
+      "loop": true,
+      "scale": 1.5,
+      "anchor": "mid",
+      "pulse": false,
+      "spin": 360
+    },
+    "gold": {
+      "label": "金光",
+      "sequence": [
+        "gold_0",
+        "gold_1",
+        "gold_2",
+        "gold_3"
+      ],
+      "frameMs": 130,
+      "loop": true,
+      "scale": 1.9,
+      "anchor": "foot",
+      "pulse": false
+    },
+    "purple": {
+      "label": "紫光",
+      "sequence": [
+        "purple_0",
+        "purple_1",
+        "purple_2",
+        "purple_3",
+        "purple_4"
+      ],
+      "frameMs": 120,
+      "loop": true,
+      "scale": 1.7,
+      "anchor": "foot",
+      "pulse": false
+    },
+    "wave": {
+      "label": "冲击波",
+      "sequence": [
+        "wave_0",
+        "wave_1",
+        "wave_2"
+      ],
+      "frameMs": 150,
+      "loop": true,
+      "scale": 1.75,
+      "anchor": "foot",
+      "pulse": false
+    },
+    "spirit": {
+      "label": "亡灵",
+      "sequence": [
+        "spirit_0",
+        "spirit_1",
+        "spirit_2",
+        "spirit_3"
+      ],
+      "frameMs": 150,
+      "loop": true,
+      "scale": 1.7,
+      "anchor": "foot",
+      "pulse": false
+    },
+    "blood": {
+      "label": "血花",
+      "sequence": [
+        "blood_0",
+        "blood_1"
+      ],
+      "frameMs": 140,
+      "loop": true,
+      "scale": 1.6,
+      "anchor": "foot",
+      "pulse": false
+    },
+    "smoke": {
+      "label": "烟雾",
+      "sequence": [
+        "smoke_0",
+        "smoke_1",
+        "smoke_2"
+      ],
+      "frameMs": 140,
+      "loop": true,
+      "scale": 1.35,
+      "anchor": "foot",
+      "pulse": false
+    },
+    "leaf": {
+      "label": "落叶",
+      "sequence": [
+        "leaf_0"
+      ],
+      "frameMs": 600,
+      "loop": true,
+      "scale": 1.4,
+      "anchor": "mid",
+      "pulse": false,
+      "drift": true
+    },
+    "tombHero": {
+      "label": "草坟",
+      "sequence": [
+        "tombHero_0"
+      ],
+      "frameMs": 300,
+      "loop": false,
+      "scale": 1,
+      "anchor": "foot",
+      "pulse": false
+    },
+    "tombVice": {
+      "label": "墓碑",
+      "sequence": [
+        "tombVice_0"
+      ],
+      "frameMs": 300,
+      "loop": false,
+      "scale": 1,
+      "anchor": "foot",
+      "pulse": false
+    },
+    "arrow": {
+      "label": "当前角色指示箭头",
+      "sequence": [
+        "arrow_0"
+      ],
+      "frameMs": 300,
+      "loop": false,
+      "scale": 1,
+      "anchor": "mid",
+      "pulse": false,
+      "sway": {
+        "deg": 15,
+        "ms": 460
+      }
+    },
+    "miss": {
+      "label": "未命中/闪避",
+      "sequence": [
+        "miss_0"
+      ],
+      "frameMs": 300,
+      "loop": false,
+      "scale": 1,
+      "anchor": "mid",
+      "pulse": false
+    }
+  },
+  "fxFrames": {
+    "thunder_0": {
+      "x": 2,
+      "y": 2,
+      "w": 36,
+      "h": 71
+    },
+    "thunder_1": {
+      "x": 40,
+      "y": 2,
+      "w": 33,
+      "h": 71
+    },
+    "thunder_2": {
+      "x": 75,
+      "y": 2,
+      "w": 27,
+      "h": 71
+    },
+    "fire_0": {
+      "x": 223,
+      "y": 2,
+      "w": 25,
+      "h": 44
+    },
+    "fire_1": {
+      "x": 273,
+      "y": 2,
+      "w": 20,
+      "h": 44
+    },
+    "fire_2": {
+      "x": 250,
+      "y": 2,
+      "w": 21,
+      "h": 44
+    },
+    "star_0": {
+      "x": 104,
+      "y": 2,
+      "w": 65,
+      "h": 68
+    },
+    "gold_0": {
+      "x": 230,
+      "y": 75,
+      "w": 24,
+      "h": 28
+    },
+    "gold_1": {
+      "x": 173,
+      "y": 75,
+      "w": 28,
+      "h": 28
+    },
+    "gold_2": {
+      "x": 256,
+      "y": 75,
+      "w": 22,
+      "h": 28
+    },
+    "gold_3": {
+      "x": 203,
+      "y": 75,
+      "w": 25,
+      "h": 28
+    },
+    "purple_0": {
+      "x": 2,
+      "y": 75,
+      "w": 39,
+      "h": 33
+    },
+    "purple_1": {
+      "x": 43,
+      "y": 75,
+      "w": 37,
+      "h": 33
+    },
+    "purple_2": {
+      "x": 82,
+      "y": 75,
+      "w": 34,
+      "h": 33
+    },
+    "purple_3": {
+      "x": 147,
+      "y": 75,
+      "w": 24,
+      "h": 33
+    },
+    "purple_4": {
+      "x": 118,
+      "y": 75,
+      "w": 27,
+      "h": 33
+    },
+    "wave_0": {
+      "x": 448,
+      "y": 2,
+      "w": 30,
+      "h": 35
+    },
+    "wave_1": {
+      "x": 414,
+      "y": 2,
+      "w": 32,
+      "h": 35
+    },
+    "wave_2": {
+      "x": 480,
+      "y": 2,
+      "w": 24,
+      "h": 35
+    },
+    "spirit_0": {
+      "x": 329,
+      "y": 2,
+      "w": 31,
+      "h": 43
+    },
+    "spirit_1": {
+      "x": 362,
+      "y": 2,
+      "w": 30,
+      "h": 43
+    },
+    "spirit_2": {
+      "x": 295,
+      "y": 2,
+      "w": 32,
+      "h": 43
+    },
+    "spirit_3": {
+      "x": 394,
+      "y": 2,
+      "w": 18,
+      "h": 43
+    },
+    "blood_0": {
+      "x": 280,
+      "y": 75,
+      "w": 22,
+      "h": 22
+    },
+    "blood_1": {
+      "x": 304,
+      "y": 75,
+      "w": 15,
+      "h": 22
+    },
+    "smoke_0": {
+      "x": 285,
+      "y": 151,
+      "w": 20,
+      "h": 12
+    },
+    "smoke_1": {
+      "x": 307,
+      "y": 151,
+      "w": 17,
+      "h": 12
+    },
+    "smoke_2": {
+      "x": 326,
+      "y": 151,
+      "w": 17,
+      "h": 12
+    },
+    "leaf_0": {
+      "x": 130,
+      "y": 168,
+      "w": 12,
+      "h": 9
+    },
+    "tombHero_0": {
+      "x": 42,
+      "y": 133,
+      "w": 31,
+      "h": 16
+    },
+    "tombVice_0": {
+      "x": 230,
+      "y": 151,
+      "w": 26,
+      "h": 14
+    },
+    "arrow_0": {
+      "x": 171,
+      "y": 2,
+      "w": 50,
+      "h": 50
+    },
+    "miss_0": {
+      "x": 258,
+      "y": 151,
+      "w": 25,
+      "h": 13
+    }
+  },
+  "effectAliases": {
+    "slash": {
+      "base": "star",
+      "scale": 1.3,
+      "also": "blood"
+    }
+  },
+  "shadow": {
+    "tint": "rgba(30,20,10,0.85)",
+    "offset": [
+      2,
+      2
+    ],
+    "transform": [
+      1,
+      0,
+      -0.42,
+      0.18,
+      0,
+      0
+    ],
+    "alpha": 0.42,
+    "note": "把当前帧（含 pose/flip/动态偏移）合成到离屏画布，source-in 填 tint 得剪影，translate(offset*scale) + transform(...)，globalAlpha=alpha，画在角色下面。"
+  }
+}
